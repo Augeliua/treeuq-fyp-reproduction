@@ -1,0 +1,7 @@
+name: trustissues
+channels:
+  - defaults
+dependencies:
+  - pip
+  - python=3.7
+prefix: /home/angelina/miniconda3/envs/trustissues

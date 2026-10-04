@@ -1,0 +1,28 @@
+# Restricted / generated datasets
+data/
+*.csv
+*.csv.gz
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Conda / virtual environments
+.conda/
+.env
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs that may become large
+*.log
